@@ -6,4 +6,4 @@
 6. Added `pytest.ini` (`pythonpath = .`) because plain `pytest -q` couldn't import `jobfeed`. Tests in `tests/test_feed.py` are untouched; the new tests are in `tests/test_search.py`.
 7. Not fixed / data doubts: 17 "Senior ..." titles are marked "Fresher" (I trusted the experience field); "Navi Mumbai" -> "Mumbai" alias kept even though they're separate cities; dedupe keeps the first copy, not the newest.
 8. Threw away: fuzzy title matching and a database. Both felt like overkill for 325 rows held in memory.
-9. Deployed: <fill in live URL, or write "not deployed">.
+9. Live: https://beep-job-feed-b5je.onrender.com/jobs?city=Pune&q=analyst (docs at /docs; free tier, first request after idle can take ~50s).
